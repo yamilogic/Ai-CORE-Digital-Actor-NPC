@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def agent57_meta_controller(intrinsic_reward, extrinsic_reward, beta):
     # Agent57: Balancing Curiosity vs. Greed
     # Total Reward = Extrinsic + beta * Intrinsic
